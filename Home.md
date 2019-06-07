@@ -11,7 +11,9 @@ Welcome to the oss-summer-2019 wiki!
 >       of conformance),
 >     U.S. Section 508 legislation,
 >     W3C HTML5 Recommendation.
+
 > iii) As this is a pre-existing product that still needs continued contributions, this technology already has a 
 > usage and application in Mozilla's web browser, Firefox.
+
 > iv) This project is an ongoing effort to make the web as accessible as possible for all web surfers! There is
 > no specific end goal, as it is constantly looking to improve itself.
